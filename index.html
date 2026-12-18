@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tristan Savergne — Portfolio BTS SIO SISR</title>
+  <meta name="description" content="Portfolio de Tristan Savergne, étudiant en BTS SIO option SISR à Caensup Sainte-Ursule (Caen).">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="#accueil" class="logo">TS<span>.</span></a>
+    <button class="burger" aria-label="Menu" onclick="document.querySelector('.nav ul').classList.toggle('open')">☰</button>
+    <ul>
+      <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#stages">Stages</a></li>
+      <li><a href="#veille">Veille</a></li>
+      <li><a href="#synthese">Tableau de synthèse</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ============ ACCUEIL ============ -->
+<section id="accueil" class="hero">
+  <div class="container">
+    <p class="tag">BTS SIO — option SISR</p>
+    <h1>Tristan Savergne</h1>
+    <p class="lead">Étudiant en 2<sup>e</sup> année à Caensup Sainte-Ursule (Caen). Je m'intéresse à l'administration des systèmes et réseaux : Windows Server, Active Directory, Linux, pare-feu et virtualisation.</p>
+    <div class="hero-btns">
+      <a href="#realisations" class="btn">Voir mes réalisations</a>
+      <a href="docs/CV_Tristan_Savergne.pdf" class="btn btn-ghost" target="_blank">Télécharger mon CV</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARCOURS ============ -->
+<section id="parcours">
+  <div class="container">
+    <h2>Parcours</h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="tl-date">2025 – 2027</span>
+        <h3>BTS SIO option SISR</h3>
+        <p>Caensup Sainte-Ursule, Caen — Solutions d'infrastructure, systèmes et réseaux.</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-date">2025</span>
+        <h3>Baccalauréat <!-- À COMPLÉTER : série / spécialités --></h3>
+        <p><!-- À COMPLÉTER : établissement --> Établissement, ville.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPÉTENCES ============ -->
+<section id="competences" class="alt">
+  <div class="container">
+    <h2>Compétences techniques</h2>
+    <div class="grid skills">
+      <div class="card">
+        <h3>Systèmes</h3>
+        <p>Windows Server, Active Directory, GPO, ADCS (autorité de certification), Debian / Linux</p>
+      </div>
+      <div class="card">
+        <h3>Réseaux</h3>
+        <p>Adressage IP, VLAN, DNS (BIND9), DHCP, routage</p>
+      </div>
+      <div class="card">
+        <h3>Sécurité</h3>
+        <p>Pare-feu OPNsense, VPN OpenVPN, certificats TLS / HTTPS</p>
+      </div>
+      <div class="card">
+        <h3>Virtualisation</h3>
+        <p>Proxmox VE, VirtualBox, VMware</p>
+      </div>
+      <div class="card">
+        <h3>Support</h3>
+        <p>GLPI, gestion d'incidents, documentation technique</p>
+      </div>
+      <div class="card">
+        <h3>Outils</h3>
+        <p>PuTTY / SSH, PowerShell, Git, GitHub Pages</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RÉALISATIONS ============ -->
+<section id="realisations">
+  <div class="container">
+    <h2>Réalisations professionnelles</h2>
+    <p class="intro">Chaque réalisation est documentée (procédure, captures) et rattachée aux compétences du Bloc 1.</p>
+
+    <div class="filters">
+      <button class="filter active" data-f="all">Toutes</button>
+      <button class="filter" data-f="tp">TP / AP</button>
+      <button class="filter" data-f="stage">Stage</button>
+      <button class="filter" data-f="perso">Projet perso</button>
+    </div>
+
+    <div class="grid projects">
+
+      <article class="card project" data-cat="tp">
+        <span class="badge">TP</span>
+        <h3>HTTPS sur OPNsense avec une AC Windows (ADCS)</h3>
+        <p>Génération de la CSR, signature avec certreq, conversion DER → PEM, puis déploiement du certificat racine sur les postes par GPO (domaine stagiaire.local).</p>
+        <ul class="comp">
+          <li>Gérer le patrimoine informatique</li>
+          <li>Mettre à disposition un service informatique</li>
+        </ul>
+        <a href="docs/https-opnsense-adcs.pdf" target="_blank" class="link">Documentation →</a>
+      </article>
+
+      <article class="card project" data-cat="tp">
+        <span class="badge">TP</span>
+        <h3>Dépannage d'un VPN OpenVPN sous OPNsense</h3>
+        <p>Diagnostic d'une connexion intermittente et correctifs : keepalive, passage en UDP4, désactivation de la compression, réglage du MTU.</p>
+        <ul class="comp">
+          <li>Répondre aux incidents et aux demandes d'assistance</li>
+          <li>Mettre à disposition un service informatique</li>
+        </ul>
+        <a href="docs/vpn-openvpn-opnsense.pdf" target="_blank" class="link">Documentation →</a>
+      </article>
+
+      <article class="card project" data-cat="tp">
+        <span class="badge">TP</span>
+        <h3>Serveur DNS BIND9 sous Debian</h3>
+        <p>Installation et configuration d'une zone DNS (asrsi.local), vérification avec named-checkconf / named-checkzone et résolution des erreurs de zone.</p>
+        <ul class="comp">
+          <li>Gérer le patrimoine informatique</li>
+          <li>Mettre à disposition un service informatique</li>
+        </ul>
+        <a href="docs/dns-bind9-debian.pdf" target="_blank" class="link">Documentation →</a>
+      </article>
+
+      <article class="card project" data-cat="stage">
+        <span class="badge badge-stage">Stage</span>
+        <h3>Stage de 2<sup>e</sup> année — janvier / février 2027</h3>
+        <p><!-- À COMPLÉTER après le stage --> Missions réalisées en entreprise, du 4 janvier au 19 février 2027.</p>
+        <ul class="comp">
+          <li>À compléter</li>
+        </ul>
+        <a href="docs/stage-2a.pdf" target="_blank" class="link">Documentation →</a>
+      </article>
+
+      <article class="card project" data-cat="perso">
+        <span class="badge badge-perso">Perso</span>
+        <h3>Homelab Proxmox</h3>
+        <p>Serveur Proxmox personnel hébergeant des VM Debian : Pi-hole (filtrage DNS) et autres services.</p>
+        <ul class="comp">
+          <li>Organiser son développement professionnel</li>
+          <li>Travailler en mode projet</li>
+        </ul>
+        <a href="docs/homelab-proxmox.pdf" target="_blank" class="link">Documentation →</a>
+      </article>
+
+      <article class="card project" data-cat="perso">
+        <span class="badge badge-perso">Perso</span>
+        <h3>Ce portfolio</h3>
+        <p>Site statique (HTML / CSS) versionné avec Git et publié avec GitHub Pages.</p>
+        <ul class="comp">
+          <li>Développer la présence en ligne de l'organisation</li>
+          <li>Organiser son développement professionnel</li>
+        </ul>
+        <a href="https://github.com/tristus-sabutus/tristus-sabutus.github.io" target="_blank" class="link">Code source →</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ STAGES ============ -->
+<section id="stages" class="alt">
+  <div class="container">
+    <h2>Stages</h2>
+    <div class="grid two">
+      <div class="card">
+        <span class="tl-date">1<sup>re</sup> année</span>
+        <h3><!-- À COMPLÉTER --> Entreprise — Ville</h3>
+        <p>Dates, contexte et missions principales.</p>
+        <a href="docs/attestation-stage-1a.pdf" target="_blank" class="link">Attestation →</a>
+      </div>
+      <div class="card">
+        <span class="tl-date">2<sup>e</sup> année · 04/01 → 19/02/2027</span>
+        <h3><!-- À COMPLÉTER --> Entreprise — Ville</h3>
+        <p>Contexte de l'entreprise et missions principales.</p>
+        <a href="docs/attestation-stage-2a.pdf" target="_blank" class="link">Attestation →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VEILLE ============ -->
+<section id="veille">
+  <div class="container">
+    <h2>Veille technologique</h2>
+    <p class="intro"><strong>Sujet :</strong> <!-- À COMPLÉTER --> ton sujet de veille (ex. : les attaques par ransomware, l'évolution de Windows Server…)</p>
+    <div class="grid two">
+      <div class="card">
+        <h3>Méthode</h3>
+        <p>Outils utilisés : flux RSS (Feedly), alertes Google, sites spécialisés (ANSSI / CERT-FR, IT-Connect, LeMagIT…).</p>
+      </div>
+      <div class="card">
+        <h3>Synthèse</h3>
+        <p>Résumé des articles importants et de ce que j'en retiens.</p>
+        <a href="docs/veille.pdf" target="_blank" class="link">Lire la synthèse →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TABLEAU DE SYNTHÈSE ============ -->
+<section id="synthese" class="alt">
+  <div class="container">
+    <h2>Tableau de synthèse</h2>
+    <p class="intro">Tableau officiel de l'épreuve : il liste les réalisations et les compétences du Bloc 1 qu'elles couvrent.</p>
+    <a href="docs/tableau-de-synthese.pdf" target="_blank" class="btn">Ouvrir le tableau de synthèse (PDF)</a>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="container center">
+    <h2>Contact</h2>
+    <p><a href="mailto:tristansavergne@gmail.com" class="link">tristansavergne@gmail.com</a></p>
+    <p>
+      <a href="https://github.com/tristus-sabutus" target="_blank" class="link">GitHub</a>
+      &nbsp;·&nbsp;
+      <a href="#" target="_blank" class="link"><!-- À COMPLÉTER --> LinkedIn</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Tristan Savergne — BTS SIO SISR · Caensup Sainte-Ursule</p>
+</footer>
+
+<script>
+  document.querySelectorAll('.filter').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.f;
+      document.querySelectorAll('.project').forEach(p => {
+        p.style.display = (f === 'all' || p.dataset.cat === f) ? '' : 'none';
+      });
+    });
+  });
+  document.querySelectorAll('.nav ul a').forEach(a =>
+    a.addEventListener('click', () => document.querySelector('.nav ul').classList.remove('open')));
+</script>
+</body>
+</html>
